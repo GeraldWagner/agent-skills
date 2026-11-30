@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagram Design v1 · Galerie</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#fffff8; --ink:#1d1d1f; --muted:#6e6e73; --rule:#d2d2d7; --hub:#0b6bcb; --hub-soft:#e8f1fb;
+          --sans:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body { font-family:var(--sans); background:var(--paper); color:var(--ink); display:grid; grid-template-columns:260px 1fr; }
+  nav { border-right:1px solid var(--rule); padding:1.25rem 1rem; overflow-y:auto; }
+  nav .brand { font-weight:600; font-size:1.05rem; }
+  nav .sub-brand { font:500 .68rem var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:.2rem 0 1rem; }
+  nav h2 { font:500 .66rem var(--mono); letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin:1.1rem 0 .35rem; }
+  .item { display:block; width:100%; text-align:left; font:inherit; font-size:.88rem; background:none; border:0; border-left:2px solid transparent;
+          padding:.28rem .6rem; color:var(--ink); cursor:pointer; border-radius:0 4px 4px 0; }
+  .item:hover { background:#f3f3ee; }
+  .item.active { border-left-color:var(--hub); background:var(--hub-soft); color:var(--hub); font-weight:600; }
+  .item.sub { padding-left:1.4rem; font-size:.82rem; color:var(--muted); }
+  main { display:flex; flex-direction:column; min-width:0; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.7rem 1.25rem; border-bottom:1px solid var(--rule); }
+  header code { font:.8rem var(--mono); color:var(--muted); }
+  header a { font-size:.82rem; color:var(--hub); text-decoration:none; }
+  iframe { flex:1; width:100%; border:0; background:var(--paper); }
+</style>
+</head>
+<body>
+  <nav aria-label="Diagrammtypen">
+    <div class="brand">Diagram Design v1</div>
+    <div class="sub-brand">Hub-Look · 31 Beispiele</div>
+      <h2>Einstieg und System</h2>
+      <button class="item" data-src="example-uebersicht.html">Übersichtskarte</button>
+      <button class="item" data-src="example-architecture.html">Architektur</button>
+      <button class="item sub" data-src="example-architecture-containment.html">↳ Containment</button>
+      <button class="item" data-src="example-architecture-delta.html">Architektur-Delta</button>
+      <button class="item" data-src="example-nested.html">Verschachtelung</button>
+      <button class="item" data-src="example-layers.html">Schichten</button>
+      <button class="item" data-src="example-deployment.html">Deployment</button>
+      <button class="item" data-src="example-exploded.html">Exploded</button>
+      <button class="item sub" data-src="example-exploded-ai-stack.html">↳ AI-Stack</button>
+      <h2>Abläufe</h2>
+      <button class="item" data-src="example-flowchart.html">Ablauf / Entscheidung</button>
+      <button class="item" data-src="example-sequence.html">Sequenz</button>
+      <button class="item sub" data-src="example-sequence-oauth.html">↳ OAuth</button>
+      <button class="item" data-src="example-swimlane.html">Swimlane</button>
+      <button class="item" data-src="example-steps.html">Schritte</button>
+      <button class="item" data-src="example-data-flow.html">Datenfluss</button>
+      <button class="item" data-src="example-loop.html">Schleife</button>
+      <button class="item" data-src="example-state.html">Zustand</button>
+      <button class="item sub" data-src="example-state-lifecycle.html">↳ Lebenszyklus</button>
+      <button class="item" data-src="example-timeline.html">Zeitleiste</button>
+      <button class="item" data-src="example-git-graph.html">Git-Graph</button>
+      <h2>Struktur und Daten</h2>
+      <button class="item" data-src="example-tree.html">Baum</button>
+      <button class="item" data-src="example-er.html">ER</button>
+      <button class="item" data-src="example-db-schema.html">DB-Schema</button>
+      <button class="item" data-src="example-uml-class.html">UML-Klassen</button>
+      <button class="item" data-src="example-dependency.html">Abhängigkeiten</button>
+      <button class="item sub" data-src="example-arc-diagram.html">↳ Arc</button>
+      <h2>Analyse und Entscheidung</h2>
+      <button class="item" data-src="example-quadrant.html">Quadrant</button>
+      <button class="item" data-src="example-venn.html">Venn</button>
+      <button class="item" data-src="example-pyramid.html">Pyramide</button>
+      <button class="item" data-src="example-fishbone.html">Fishbone</button>
+      <button class="item" data-src="example-requirement-traceability.html">Traceability</button>
+  </nav>
+  <main>
+    <header><code id="file"></code><a id="raw" href="#" target="_blank" rel="noopener">In neuem Tab öffnen ↗</a></header>
+    <iframe id="view" title="Diagramm-Vorschau"></iframe>
+  </main>
+<script>
+  const items = [...document.querySelectorAll('.item')];
+  const view = document.getElementById('view'), file = document.getElementById('file'), raw = document.getElementById('raw');
+  function show(btn) {
+    items.forEach(b => b.classList.toggle('active', b === btn));
+    const src = btn.dataset.src;
+    view.src = src; file.textContent = 'assets/' + src; raw.href = src;
+    history.replaceState(null, '', '#' + src.replace(/^example-|\.html$/g, ''));
+  }
+  items.forEach(b => b.addEventListener('click', () => show(b)));
+  const start = items.find(b => b.dataset.src === 'example-' + location.hash.slice(1) + '.html') || items[0];
+  show(start);
+</script>
+</body>
+</html>
