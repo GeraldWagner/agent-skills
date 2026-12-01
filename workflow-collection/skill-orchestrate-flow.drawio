@@ -1,0 +1,159 @@
+<mxfile host="65bd71144e">
+    <diagram name="scom-orchestrate" id="0">
+        <mxGraphModel dx="988" dy="1540" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1600" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="s_start" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="Start" vertex="1">
+                    <mxGeometry height="40" width="120" x="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_end" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" value="Ende" vertex="1">
+                    <mxGeometry height="40" width="120" x="360" y="1480" as="geometry"/>
+                </mxCell>
+                <mxCell id="v_prep" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;" value="Vorbereitung: Ticket + Rules&lt;br&gt;(Blueprint scom://blueprints/ticket)" vertex="1">
+                    <mxGeometry height="50" width="240" x="300" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="p0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="0 ENTER&lt;br&gt;Ticket nach in-progress/&lt;br&gt;User: Jira &#39;In Progress&#39;" vertex="1">
+                    <mxGeometry height="50" width="240" x="300" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="1 Doc Scan&lt;br&gt;Docs + Rules prüfen, Spezifikation vorschlagen" vertex="1">
+                    <mxGeometry height="60" width="240" x="300" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="d2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="2 Grill Gate&lt;br&gt;User approved?" vertex="1">
+                    <mxGeometry height="90" width="240" x="300" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="p3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="3 Plan&lt;br&gt;Dateien, Module, Teststrategie, Risiken" vertex="1">
+                    <mxGeometry height="60" width="240" x="300" y="500" as="geometry"/>
+                </mxCell>
+                <mxCell id="p4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="4 Red&lt;br&gt;Tests schreiben, müssen FAILEN&lt;br&gt;Commit: test: …" vertex="1">
+                    <mxGeometry height="60" width="240" x="300" y="590" as="geometry"/>
+                </mxCell>
+                <mxCell id="p5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="5 Green&lt;br&gt;Minimale Implementierung, Tests PASSEN" vertex="1">
+                    <mxGeometry height="50" width="240" x="300" y="680" as="geometry"/>
+                </mxCell>
+                <mxCell id="p6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="6 Refactor&lt;br&gt;Lint, Format, Typecheck&lt;br&gt;Commit: feat: …" vertex="1">
+                    <mxGeometry height="60" width="240" x="300" y="770" as="geometry"/>
+                </mxCell>
+                <mxCell id="d7" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="7 Internal Review&lt;br&gt;Critical Findings?" vertex="1">
+                    <mxGeometry height="90" width="240" x="300" y="860" as="geometry"/>
+                </mxCell>
+                <mxCell id="p8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="8 Doc Sync&lt;br&gt;writing.docs, curator (retro)" vertex="1">
+                    <mxGeometry height="50" width="240" x="300" y="990" as="geometry"/>
+                </mxCell>
+                <mxCell id="d8" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="Änderungen nötig?" vertex="1">
+                    <mxGeometry height="90" width="240" x="300" y="1080" as="geometry"/>
+                </mxCell>
+                <mxCell id="p9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="9 Report&lt;br&gt;Files, Tests, offene Punkte&lt;br&gt;User: Red-Tests bleiben?" vertex="1">
+                    <mxGeometry height="60" width="240" x="300" y="1210" as="geometry"/>
+                </mxCell>
+                <mxCell id="p10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="10 External Review Prep&lt;br&gt;Plan löschen, All Changes" vertex="1">
+                    <mxGeometry height="50" width="240" x="300" y="1300" as="geometry"/>
+                </mxCell>
+                <mxCell id="p11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" value="11 EXIT&lt;br&gt;Ticket nach done/, User: Jira &#39;Done&#39;" vertex="1">
+                    <mxGeometry height="50" width="240" x="300" y="1390" as="geometry"/>
+                </mxCell>
+                <mxCell id="sk_curator1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="Skill: curator&lt;br&gt;(scope docs, scope rules)" vertex="1">
+                    <mxGeometry height="50" width="180" x="640" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="sk_grill" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="Skill: grill-me&lt;br&gt;(auf Story anwenden)" vertex="1">
+                    <mxGeometry height="50" width="180" x="640" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="sk_review" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="Skill: review&lt;br&gt;(scope recent, read-only)" vertex="1">
+                    <mxGeometry height="50" width="180" x="640" y="880" as="geometry"/>
+                </mxCell>
+                <mxCell id="sk_curator8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="Skill: curator&lt;br&gt;(scope docs, scope adr)" vertex="1">
+                    <mxGeometry height="50" width="180" x="640" y="990" as="geometry"/>
+                </mxCell>
+                <mxCell id="box_ja" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="Kurze Liste,&lt;br&gt;User entscheidet" vertex="1">
+                    <mxGeometry height="50" width="180" x="640" y="1100" as="geometry"/>
+                </mxCell>
+                <mxCell id="note_mode" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=6;" value="Modi:&lt;br&gt;manual (Default): User bestätigt jede Phase (&#39;Continue with …?&#39;)&lt;br&gt;auto: alle Phasen ohne Rückfrage&lt;br&gt;Jede Phase aktualisiert sofort das Ticket" vertex="1">
+                    <mxGeometry height="80" width="240" x="640" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="s_start" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="v_prep" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="v_prep" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="p0" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="p0" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="p1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="d2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="1" source="d2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="p3" value="Ja">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" edge="1" parent="1" source="d2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;exitX=0.25;exitY=0.25;exitDx=0;exitDy=0;entryX=0.25;entryY=0.75;entryDx=0;entryDy=0;" target="d2" value="Nein (neu grillen)">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="220" y="392.5"/>
+                            <mxPoint x="220" y="437.5"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="1" source="p3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="p4" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="p5" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e9" edge="1" parent="1" source="p5" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="p6" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e10" edge="1" parent="1" source="p6" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="d7" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e11" edge="1" parent="1" source="d7" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="p5" value="Ja: zurück zu 5 Green">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="240" y="905"/>
+                            <mxPoint x="240" y="705"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e12" edge="1" parent="1" source="d7" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="p8" value="Nein">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e13" edge="1" parent="1" source="p8" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="d8" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e14" edge="1" parent="1" source="d8" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="p9" value="Nein">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e15" edge="1" parent="1" source="d8" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="box_ja" value="Ja">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e16" edge="1" parent="1" source="box_ja" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="p9" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="730" y="1235"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e17" edge="1" parent="1" source="p9" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="p10" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e18" edge="1" parent="1" source="p10" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="p11" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e19" edge="1" parent="1" source="p11" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;html=1;rounded=0;" target="e_end" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f1" edge="1" parent="1" source="p1" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#9673a6;" target="sk_curator1" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2" edge="1" parent="1" source="d2" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#9673a6;" target="sk_grill" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f3" edge="1" parent="1" source="d7" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#9673a6;" target="sk_review" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f4" edge="1" parent="1" source="p8" style="endArrow=none;dashed=1;html=1;rounded=0;strokeColor=#9673a6;" target="sk_curator8" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

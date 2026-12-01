@@ -1,0 +1,261 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="diagram-re-design-flow" id="flow1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="2100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+<mxCell id="dd_band0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f5f7fa;" value="" vertex="1"><mxGeometry x="0" y="60" width="1800" height="100" as="geometry"/></mxCell>
+<mxCell id="dd_lab0" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Start" vertex="1"><mxGeometry x="820" y="95" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;" value="" vertex="1"><mxGeometry x="0" y="160" width="1800" height="160" as="geometry"/></mxCell>
+<mxCell id="dd_lab1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Style-Gate" vertex="1"><mxGeometry x="820" y="225" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f5f7fa;" value="" vertex="1"><mxGeometry x="0" y="320" width="1800" height="160" as="geometry"/></mxCell>
+<mxCell id="dd_lab2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Lohnt ein Bild?" vertex="1"><mxGeometry x="820" y="385" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;" value="" vertex="1"><mxGeometry x="0" y="480" width="1800" height="100" as="geometry"/></mxCell>
+<mxCell id="dd_lab3" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Brief" vertex="1"><mxGeometry x="820" y="515" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f5f7fa;" value="" vertex="1"><mxGeometry x="0" y="580" width="1800" height="100" as="geometry"/></mxCell>
+<mxCell id="dd_lab4" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Typ wählen" vertex="1"><mxGeometry x="820" y="615" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;" value="" vertex="1"><mxGeometry x="0" y="680" width="1800" height="100" as="geometry"/></mxCell>
+<mxCell id="dd_lab5" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Plan bestätigen" vertex="1"><mxGeometry x="820" y="715" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f5f7fa;" value="" vertex="1"><mxGeometry x="0" y="780" width="1800" height="100" as="geometry"/></mxCell>
+<mxCell id="dd_lab6" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Zeichnen" vertex="1"><mxGeometry x="820" y="815" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;" value="" vertex="1"><mxGeometry x="0" y="880" width="1800" height="100" as="geometry"/></mxCell>
+<mxCell id="dd_lab7" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Prüfen" vertex="1"><mxGeometry x="820" y="915" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f5f7fa;" value="" vertex="1"><mxGeometry x="0" y="980" width="1800" height="160" as="geometry"/></mxCell>
+<mxCell id="dd_lab8" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Befunde?" vertex="1"><mxGeometry x="820" y="1045" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;" value="" vertex="1"><mxGeometry x="0" y="1140" width="1800" height="100" as="geometry"/></mxCell>
+<mxCell id="dd_lab9" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Rendern" vertex="1"><mxGeometry x="820" y="1175" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f5f7fa;" value="" vertex="1"><mxGeometry x="0" y="1240" width="1800" height="160" as="geometry"/></mxCell>
+<mxCell id="dd_lab10" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Browser?" vertex="1"><mxGeometry x="820" y="1305" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#ffffff;" value="" vertex="1"><mxGeometry x="0" y="1400" width="1800" height="120" as="geometry"/></mxCell>
+<mxCell id="dd_lab11" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Taste Gate" vertex="1"><mxGeometry x="820" y="1445" width="160" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_band12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;fillColor=#f5f7fa;" value="" vertex="1"><mxGeometry x="0" y="1520" width="1800" height="140" as="geometry"/></mxCell>
+<mxCell id="dd_lab12" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#666666;fontFamily=IBM Plex Sans;" value="Ende" vertex="1"><mxGeometry x="820" y="1575" width="160" height="30" as="geometry"/></mxCell>
+
+        
+        <mxCell id="2" value="Skill: diagram-re-design" style="text;html=1;align=center;verticalAlign=middle;fontFamily=IBM Plex Sans;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="20" width="400" height="40" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="3" value="Start: Auftrag&lt;br&gt;(Bildfrage, Knoten/Kanten, Zieldatei)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="80" width="300" height="60" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="4" value="Würde eine Tabelle mit drei Spalten dasselbe sagen?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="340" width="300" height="120" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="5" value="Ende: Melden statt zeichnen" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="370" width="240" height="60" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="6" value="🧭 1 Brief&lt;br&gt;Bildfrage, Knoten, Kanten; nichts erfinden" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="500" width="240" height="60" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="7" value="🧭 2 Typ wählen&lt;br&gt;einer von 26 Typen; Referenz lesen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="600" width="240" height="60" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="8" value="🧭 3 Zeichnen&lt;br&gt;Template kopieren, SVG inline" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="800" width="240" height="60" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="9" value="🛠️ assets/template.html" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=IBM Plex Sans;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="810" width="240" height="40" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="10" value="🧭 4 Prüfen&lt;br&gt;Skripte: Geometrie und Regeln" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="900" width="240" height="60" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="11" value="🛠️ scripts/self_check.py" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=IBM Plex Sans;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="872" width="240" height="36" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="12" value="🛠️ scripts/verify_geometry.py" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=IBM Plex Sans;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="952" width="240" height="36" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="13" value="Befunde?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1000" width="300" height="120" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="14" value="🧭 5 Rendern und ansehen&lt;br&gt;PNG ansehen, mind. 1 Mangel nennen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="1160" width="240" height="60" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="15" value="🛠️ scripts/export_png.py" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=IBM Plex Sans;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1170" width="240" height="40" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="16" value="Browser / Playwright vorhanden?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1260" width="300" height="120" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="17" value="Hinweis: „nicht visuell geprüft“ melden" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1295" width="240" height="50" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="18" value="🧭 6 Taste Gate&lt;br&gt;Checkliste: Bildfrage beantwortet, Besitzerfarben, Accent max. 2, nur IBM Plex, Barrierefreiheit, Skripte grün" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="1420" width="240" height="80" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="19" value="Ende: Meldung an Aufrufer&lt;br&gt;Datei, Typ und Bildfrage, Prüfstatus, Gestrichen / offen" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=IBM Plex Sans;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1540" width="300" height="90" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="20" value="Legende:" style="text;html=1;align=left;verticalAlign=middle;fontFamily=IBM Plex Sans;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="1680" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="Phase" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="120" y="1680" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="Entscheidung" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=IBM Plex Sans;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="245" y="1680" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="Skript" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=IBM Plex Sans;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="390" y="1680" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="Start / Ende" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=IBM Plex Sans;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="515" y="1680" width="120" height="30" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" edge="1" parent="1" source="3" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="Nein" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="4" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="Ja" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="4" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" edge="1" parent="1" source="6" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" edge="1" parent="1" source="7" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" edge="1" parent="1" source="8" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" edge="1" parent="1" source="10" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="37" value="Nein" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="13" target="14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="38" value="Ja: beheben, erneut prüfen" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="13" target="10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="1060" />
+              <mxPoint x="110" y="930" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" edge="1" parent="1" source="14" target="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="40" value="Ja" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="16" target="18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="41" value="Nein" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="16" target="17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="42" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="17" target="18">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="1460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="43" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" edge="1" parent="1" source="18" target="19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        
+        <mxCell id="50" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=none;dashed=1;html=1;strokeColor=#9673a6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="8" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="51" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=none;dashed=1;html=1;strokeColor=#9673a6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="10" target="11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="52" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=none;dashed=1;html=1;strokeColor=#9673a6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="10" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="53" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=none;dashed=1;html=1;strokeColor=#9673a6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="14" target="15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      <mxCell id="dd_title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontFamily=IBM Plex Sans;fontSize=20;fontStyle=1;" value="Skill: diagram-design" vertex="1"><mxGeometry x="1000" y="20" width="400" height="40" as="geometry"/></mxCell>
+<mxCell id="dd_start" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=IBM Plex Sans;fontSize=12;" value="Start: Auftrag&lt;br&gt;(Diagramm gewünscht)" vertex="1"><mxGeometry x="1040" y="80" width="300" height="60" as="geometry"/></mxCell>
+<mxCell id="dd_d1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=IBM Plex Sans;fontSize=12;" value="Style-Guide angepasst?&lt;br&gt;(.diagram-design / Profil)" vertex="1"><mxGeometry x="1040" y="180" width="300" height="120" as="geometry"/></mxCell>
+<mxCell id="dd_u1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontFamily=IBM Plex Sans;fontSize=11;" value="Nutzer fragen: URL, Skill, Ordner, Tokens, Default oder Profil" vertex="1"><mxGeometry x="1440" y="210" width="260" height="60" as="geometry"/></mxCell>
+<mxCell id="dd_d2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=IBM Plex Sans;fontSize=12;" value="Tabelle oder Absatz besser?" vertex="1"><mxGeometry x="1040" y="340" width="300" height="120" as="geometry"/></mxCell>
+<mxCell id="dd_nodraw" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontFamily=IBM Plex Sans;fontSize=11;" value="Nicht zeichnen: Tabelle oder Absatz" vertex="1"><mxGeometry x="1440" y="370" width="260" height="60" as="geometry"/></mxCell>
+<mxCell id="dd_imp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontFamily=IBM Plex Sans;fontSize=11;" value="Import: .drawio, Mermaid, Excalidraw, PlantUML → Extractor-Skript → Digest" vertex="1"><mxGeometry x="1440" y="80" width="260" height="60" as="geometry"/></mxCell>
+<mxCell id="dd_p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" value="🧭 1 Muster + Typ wählen&lt;br&gt;Muster (optional), 1 von 52 Typen" vertex="1"><mxGeometry x="1070" y="600" width="240" height="60" as="geometry"/></mxCell>
+<mxCell id="dd_t1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=IBM Plex Sans;fontSize=11;" value="🛠️ references/type-*.md, semantic-patterns.md" vertex="1"><mxGeometry x="1440" y="605" width="260" height="50" as="geometry"/></mxCell>
+<mxCell id="dd_p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" value="🧭 2 Plan bestätigen&lt;br&gt;Typ, Größe, Streichungen; User kann umlenken" vertex="1"><mxGeometry x="1070" y="700" width="240" height="60" as="geometry"/></mxCell>
+<mxCell id="dd_p3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" value="🧭 3 Zeichnen&lt;br&gt;Template hell / dunkel / voll, optional Animation" vertex="1"><mxGeometry x="1070" y="800" width="240" height="60" as="geometry"/></mxCell>
+<mxCell id="dd_t3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=IBM Plex Sans;fontSize=11;" value="🛠️ assets/template*.html" vertex="1"><mxGeometry x="1440" y="805" width="260" height="50" as="geometry"/></mxCell>
+<mxCell id="dd_p4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" value="🧭 4 Prüfen&lt;br&gt;Skripte: Geometrie und Regeln" vertex="1"><mxGeometry x="1070" y="900" width="240" height="60" as="geometry"/></mxCell>
+<mxCell id="dd_t4a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=IBM Plex Sans;fontSize=11;" value="🛠️ scripts/self_check.py" vertex="1"><mxGeometry x="1440" y="872" width="260" height="36" as="geometry"/></mxCell>
+<mxCell id="dd_t4b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=IBM Plex Sans;fontSize=11;" value="🛠️ scripts/verify_geometry.py" vertex="1"><mxGeometry x="1440" y="952" width="260" height="36" as="geometry"/></mxCell>
+<mxCell id="dd_d3" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=IBM Plex Sans;fontSize=12;" value="Befunde?" vertex="1"><mxGeometry x="1040" y="1000" width="300" height="120" as="geometry"/></mxCell>
+<mxCell id="dd_p5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" value="🧭 5 Rendern und ansehen&lt;br&gt;PNG ansehen, mind. 1 Mangel nennen" vertex="1"><mxGeometry x="1070" y="1160" width="240" height="60" as="geometry"/></mxCell>
+<mxCell id="dd_t5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontFamily=IBM Plex Sans;fontSize=11;" value="🛠️ scripts/export_png.py" vertex="1"><mxGeometry x="1440" y="1170" width="260" height="50" as="geometry"/></mxCell>
+<mxCell id="dd_d4" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=IBM Plex Sans;fontSize=12;" value="Browser / Playwright vorhanden?" vertex="1"><mxGeometry x="1040" y="1260" width="300" height="120" as="geometry"/></mxCell>
+<mxCell id="dd_n4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontFamily=IBM Plex Sans;fontSize=11;" value="Hinweis: „nicht visuell geprüft“" vertex="1"><mxGeometry x="1440" y="1295" width="260" height="50" as="geometry"/></mxCell>
+<mxCell id="dd_p6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontFamily=IBM Plex Sans;fontSize=12;" value="🧭 6 Taste Gate&lt;br&gt;Checkliste (§9): Typ, Streichen, Signal, Technik, Schrift" vertex="1"><mxGeometry x="1070" y="1420" width="240" height="80" as="geometry"/></mxCell>
+<mxCell id="dd_end" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=IBM Plex Sans;fontSize=12;" value="Ende: HTML/SVG-Datei&lt;br&gt;+ Meldung (Datei, Typ, Prüfstatus)" vertex="1"><mxGeometry x="1040" y="1540" width="300" height="90" as="geometry"/></mxCell>
+<mxCell id="dd_g1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=2;fontSize=11;fontColor=#808080;fontFamily=IBM Plex Sans;" value="kein Style-Gate (fester Hub-Look)" vertex="1"><mxGeometry x="320" y="225" width="200" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_g2" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=2;fontSize=11;fontColor=#808080;fontFamily=IBM Plex Sans;" value="kein eigener Brief-Schritt" vertex="1"><mxGeometry x="1210" y="525" width="200" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_g3" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=2;fontSize=11;fontColor=#808080;fontFamily=IBM Plex Sans;" value="kein Plan-Schritt (läuft ohne Rückfrage)" vertex="1"><mxGeometry x="320" y="725" width="230" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_e1" edge="1" parent="1" source="dd_start" target="dd_d1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e2" edge="1" parent="1" source="dd_d1" target="dd_d2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;" value="Ja"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e3" edge="1" parent="1" source="dd_d1" target="dd_u1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Nein"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e4" edge="1" parent="1" source="dd_u1" target="dd_d2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e5" edge="1" parent="1" source="dd_d2" target="dd_p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;" value="Nein"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e6" edge="1" parent="1" source="dd_d2" target="dd_nodraw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Ja"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e7" edge="1" parent="1" source="dd_start" target="dd_imp" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;dashed=1;html=1;strokeColor=#9673a6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Import"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_f_p1" edge="1" parent="1" source="dd_p1" target="dd_p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_f_p2" edge="1" parent="1" source="dd_p2" target="dd_p3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_f_p3" edge="1" parent="1" source="dd_p3" target="dd_p4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_f_p4" edge="1" parent="1" source="dd_p4" target="dd_d3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e8" edge="1" parent="1" source="dd_d3" target="dd_p5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;" value="Nein"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e9" edge="1" parent="1" source="dd_d3" target="dd_p4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Ja: beheben, erneut prüfen"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1010" y="1060"/><mxPoint x="1010" y="930"/></Array></mxGeometry></mxCell>
+<mxCell id="dd_e10" edge="1" parent="1" source="dd_p5" target="dd_d4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e11" edge="1" parent="1" source="dd_d4" target="dd_p6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;" value="Ja"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e12" edge="1" parent="1" source="dd_d4" target="dd_n4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Nein"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e13" edge="1" parent="1" source="dd_n4" target="dd_p6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_e14" edge="1" parent="1" source="dd_p6" target="dd_end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=block;html=1;fontFamily=IBM Plex Sans;fontSize=11;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_x0" edge="1" parent="1" source="dd_p1" target="dd_t1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=none;dashed=1;html=1;strokeColor=#9673a6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_x1" edge="1" parent="1" source="dd_p3" target="dd_t3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=none;dashed=1;html=1;strokeColor=#9673a6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_x2" edge="1" parent="1" source="dd_p4" target="dd_t4a" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=none;dashed=1;html=1;strokeColor=#9673a6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_x3" edge="1" parent="1" source="dd_p4" target="dd_t4b" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=none;dashed=1;html=1;strokeColor=#9673a6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_x4" edge="1" parent="1" source="dd_p5" target="dd_t5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;endArrow=none;dashed=1;html=1;strokeColor=#9673a6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value=""><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="dd_tbl_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=IBM Plex Sans;fontSize=16;fontStyle=1;" value="Vergleich in Kürze" vertex="1"><mxGeometry x="100" y="1740" width="400" height="30" as="geometry"/></mxCell>
+<mxCell id="dd_tbl" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;fontFamily=IBM Plex Sans;" value='&lt;table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;width:100%;font-size:12px;border-color:#b3b3b3;"&gt;&lt;tr&gt;&lt;th style="background:#dae8fc;text-align:left;"&gt;Aspekt&lt;/th&gt;&lt;th style="background:#dae8fc;text-align:left;"&gt;diagram-re-design&lt;/th&gt;&lt;th style="background:#dae8fc;text-align:left;"&gt;diagram-design&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Look&lt;/b&gt;&lt;/td&gt;&lt;td&gt;fest: Hub-Look (Besitzerfarben, IBM Plex, Offline-Icons)&lt;/td&gt;&lt;td&gt;skinnbar über style-guide.md (Instrument Serif, Geist), Onboarding und Profile&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Umfang&lt;/b&gt;&lt;/td&gt;&lt;td&gt;26 Typen&lt;/td&gt;&lt;td&gt;52 Typen plus semantische Muster&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Einstieg&lt;/b&gt;&lt;/td&gt;&lt;td&gt;Auftrag mit Knoten und Kanten samt Quellen; nichts erfinden&lt;/td&gt;&lt;td&gt;Style-Guide-Gate beim ersten Mal; optionaler Import aus draw.io, Mermaid, Excalidraw, PlantUML&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Nutzer-Interaktion&lt;/b&gt;&lt;/td&gt;&lt;td&gt;keine: läuft als Fork ohne Gesprächsverlauf&lt;/td&gt;&lt;td&gt;fragt beim Style-Gate und bestätigt den Plan vor dem Zeichnen (wenn erreichbar)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Varianten&lt;/b&gt;&lt;/td&gt;&lt;td&gt;eine Vorlage, eine Datei&lt;/td&gt;&lt;td&gt;hell, dunkel, voll, Terminal, sketchy, optional Animation&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style="background:#f5f5f5;"&gt;&lt;b&gt;Gemeinsam&lt;/b&gt;&lt;/td&gt;&lt;td colspan="2"&gt;Fork + Haiku, Streichen vor Hinzufügen, max. 9 Knoten und 12 Pfeile, sechs Verbindungsregeln, self_check + verify_geometry, Rendern (max. 2 Runden), Taste Gate&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;' vertex="1"><mxGeometry x="100" y="1780" width="1600" height="250" as="geometry"/></mxCell>
+</root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

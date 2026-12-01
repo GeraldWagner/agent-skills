@@ -1,0 +1,76 @@
+<mxfile host="65bd71144e">
+    <diagram id="y2BSamjlMgiSm8eq73N0" name="Agent-Skill-Pairing">
+        <mxGraphModel dx="669" dy="992" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;align=left;fontStyle=1;fontSize=14;" value="Agent + Skill Pairing" vertex="1">
+                    <mxGeometry height="30" width="200" x="80" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="orch" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#f8cecc;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;strokeColor=#b85450;rounded=1;" value="🤖 Agent: Orchestrator" vertex="1">
+                    <mxGeometry height="78" width="180" x="300" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="orch_r0" parent="orch" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="🛠️ Skill: Workflow" vertex="1">
+                    <mxGeometry height="26" width="180" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="orch_r1" parent="orch" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontStyle=2;fontColor=#666666;" value="📝 Description" vertex="1">
+                    <mxGeometry height="26" width="180" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="wf" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="Workflow" vertex="1">
+                    <mxGeometry height="80" width="80" x="350" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl" parent="1" style="text;html=1;align=left;fontSize=11;fontColor=#666666;" value="delegiert an spezialisierte Agents" vertex="1">
+                    <mxGeometry height="20" width="200" x="450" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="rev" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#f8cecc;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;strokeColor=#b85450;rounded=1;" value="🤖 Sub-Agent: Review &lt;span style=&quot;color: rgb(128, 128, 128);&quot;&gt;(Beispiel)&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="78" width="210" x="50" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="rev_r0" parent="rev" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="🛠️ Skill: Code Review" vertex="1">
+                    <mxGeometry height="26" width="210" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="rev_r1" parent="rev" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontStyle=2;fontColor=#666666;" value="📝 Description" vertex="1">
+                    <mxGeometry height="26" width="210" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="xy" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#f8cecc;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;strokeColor=#b85450;rounded=1;" value="🤖 Sub-Agent: XY" vertex="1">
+                    <mxGeometry height="130" width="180" x="300" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="xy_r0" parent="xy" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="🛠️ Skill: XY" vertex="1">
+                    <mxGeometry height="26" width="180" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="xy_r1" parent="xy" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="🛠️ Skill: XY" vertex="1">
+                    <mxGeometry height="26" width="180" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="xy_r2" parent="xy" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="🛠️ Skill: XY etc." vertex="1">
+                    <mxGeometry height="26" width="180" y="78" as="geometry"/>
+                </mxCell>
+                <mxCell id="xy_r3" parent="xy" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontStyle=2;fontColor=#666666;" value="📝 Description" vertex="1">
+                    <mxGeometry height="26" width="180" y="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="more" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#f8cecc;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;strokeColor=#b85450;rounded=1;dashed=1;opacity=60;" value="🤖 Sub-Agent: …" vertex="1">
+                    <mxGeometry height="78" width="180" x="520" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="more_r0" parent="more" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="🛠️ Skill: …" vertex="1">
+                    <mxGeometry height="26" width="180" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="more_r1" parent="more" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontStyle=2;fontColor=#666666;" value="📝 Description" vertex="1">
+                    <mxGeometry height="26" width="180" y="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="orch" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;html=1;endArrow=block;" target="wf" value="führt aus">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="wf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;html=1;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="rev" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="wf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;html=1;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="xy" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" source="wf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=20;html=1;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="more" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="leg" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=6;" value="Legende:&amp;nbsp;&lt;div&gt;&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;background-color: transparent; color: rgb(63, 63, 63); text-align: right;&quot;&gt;Kopfzeile = Agent, Zeilen = Skills des Agents&lt;/span&gt;&lt;/li&gt;&lt;li&gt;Gestrichelt = Platzhalter für weitere Agents.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="90" width="386" x="54" y="520" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
