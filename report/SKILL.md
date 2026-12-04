@@ -12,7 +12,8 @@ Write a report: $ARGUMENTS
 
 1. Read `FORMAT-default.md` from this skill's folder, and `FORMAT-<kind>.md` if it exists.
 2. Find the target folder: `--out <path>`, else the folder of an existing index in the current directory, else ask.
-3. Missing `--lang` or `--audience`? Ask once, briefly.
+3. Read the context of the target folder, where it exists: `NOTES.md` (in the target folder and its parent), `MISSION.md`, `RESOURCES.md`, and the index. Follow them. They are read-only for this run.
+4. Missing `--lang` or `--audience`? Ask once, briefly.
 
 ## Write it with `teach`
 
@@ -20,12 +21,13 @@ Start a subagent with the Agent tool, `model: "sonnet"`, and give it everything 
 
 - the task, the kind, the topic, the target folder and the flags
 - the full text of `FORMAT-default.md`, and of `FORMAT-<kind>.md` if it exists
+- what the context files of the target folder say
 - the rules below
 
 The subagent calls the Skill tool with `teach`. The deliverable is one report that answers one question for one reader. From `teach` it takes the workspace conventions, numbering, shared `./assets/`, sources first with citations, glossary, anchor links, and opening the file for the user. On top:
 
 - **File:** `NNNN-<dash-case-slug>.html` (`.md` with `--md`) in the target folder. The next number comes from the folder, as in `teach`.
-- **Index:** update an index that exists (`index.html` or `INDEX.md`). Without one, write only the file.
+- **Index:** read an index that exists (`index.html` or `INDEX.md`) before writing, update it after. Without one, write only the file.
 - **Diagrams:** one call to the `diagram-re-design` skill per diagram the format calls for, with the brief `<picture question> · <nodes and edges with sources> · <target file>`. Embed the returned `<svg>` in the report, and its font `<link>` once. A diagram fails? Write a small table or the text and add the line `Diagram missing: <reason>`. The report is written either way.
 
 Done when:
