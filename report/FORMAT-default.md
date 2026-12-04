@@ -2,6 +2,10 @@
 
 Base for every report. A `FORMAT-<kind>.md` adds to it, never replaces it.
 
+## Header diagram
+
+One overview picture above the question: the parts of the topic and how they connect.
+
 ## Question
 
 Two or three lines on top: what must the reader know or decide?
@@ -16,7 +20,7 @@ Branch, commit, date. Say if you read it or ran it. Without state, `file:line` s
 Three to six. Each one:
 
 - **Headline:** the claim, not the topic ("The cache hides the failure", not "Caching").
-- **Diagram:** only if it beats a table. One picture question per section.
+- **Diagram:** one per section, one picture question each. Draw it even when a table could do the job. Use a table or text only when there is nothing to connect or compare: then add the line `Diagram missing: <reason>`.
 - **Text:** two to four sentences. Mark each claim's source with exactly one of `[c]` code (`file:line`, commit), `[t]` ticket, `[d]` doc, `[r]` a run or test result.
 
 ## Open questions

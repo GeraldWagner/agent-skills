@@ -32,7 +32,7 @@ Abgeleitet aus [diagram-design](https://github.com/cathrynlavery/diagram-design)
 - Fertig ist das Bild, wenn nichts mehr weg kann. Zieldichte 4/10.
 - **Nichts erfinden.** Jeder Knoten und jede Kante stammt aus dem Auftrag oder einer genannten Quelle. Fehlt etwas, zeichne es als `dorm` (gestrichelt) und schreibe „offen“ ins Sublabel, oder lass es weg.
 
-Kein Bild, wenn eine Tabelle mit drei Spalten dasselbe sagt (Listen, Zuordnungen, Vorher/Nachher nur mit Attributen). Dann melde das statt zu zeichnen.
+Im Zweifel zeichnen, auch wenn eine Tabelle es könnte. Kein Bild nur bei reinen Listen ohne Beziehungen: nichts zu verbinden, nichts zu vergleichen. Dann melde das statt zu zeichnen.
 
 ---
 
@@ -138,7 +138,7 @@ Legende als waagerechter Streifen unten mit ~60px Extra-Höhe in der viewBox, nu
 
 ## 9. Taste Gate
 
-- [ ] Bildfrage beantwortet? Wäre eine Tabelle besser?
+- [ ] Bildfrage beantwortet? Reine Liste ohne Beziehungen: melden statt zeichnen.
 - [ ] Kann ein Knoten, ein Pfeil, ein Label weg? Können zwei Knoten verschmelzen?
 - [ ] Jeder Knoten aus dem Auftrag belegt oder als `dorm`/offen markiert?
 - [ ] Jede Box genau eine Besitzerfarbe, Legende deckt genau die benutzten ab?
