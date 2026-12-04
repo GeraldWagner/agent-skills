@@ -21,6 +21,8 @@ Einzige Quelle für Farben und Schriften. Type-Referenzen nennen Rollen (`ink`, 
 
 Kein Punktraster, keine Schatten, keine Verläufe. Radius 6 für Boxen, 8 für Zonen, 2 für Typ-Tags.
 
+Jedes Diagramm steht in einem Rahmen `.dg`: `1.5px solid rule`, Radius 8, auf `paper`, ohne Schatten, ohne weiße Linie (auf `paper` unsichtbar). Prüfen am gerenderten Bild.
+
 ## Besitzerfarben (Node-Treatments)
 
 Jede Box bekommt genau eine Besitzerfarbe. Eine Legende zeigt nur die benutzten.

@@ -12,6 +12,7 @@
       --color-ink:     #1d1d1f;
       --color-muted:   #6e6e73;
       --color-accent:  #0b6bcb;
+      --color-rule:    rgba(29,29,31,0.12);
       --font-sans:     'IBM Plex Sans', system-ui, sans-serif;
       --font-serif:    'IBM Plex Sans', system-ui, sans-serif;
       --font-mono:     'IBM Plex Mono', ui-monospace, monospace;
@@ -33,6 +34,8 @@
        type ramp is never silently scaled down). This wrapper lets a narrow
        screen scroll the diagram instead of the whole page. */
     .diagram-container { width: 100%; overflow-x: auto; }
+    /* Frame: hairline `rule`, zone radius 8, no shadow, page stays `paper`. */
+    .dg { border: 1.5px solid var(--color-rule); border-radius: 8px; }
 
     .eyebrow {
       font-family: var(--font-mono);
@@ -71,7 +74,7 @@
     <h1>[Diagram title]</h1>
 
     <!-- Replace [diagram-slug] with a unique slug for this diagram before export. -->
-    <div class="diagram-container">
+    <div class="diagram-container dg">
       <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="[diagram-slug]-title [diagram-slug]-desc">
         <title id="[diagram-slug]-title">[Diagram title]</title>
         <desc id="[diagram-slug]-desc">[One sentence describing what the diagram shows]</desc>
