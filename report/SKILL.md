@@ -1,6 +1,6 @@
 ---
 name: report
-description: Write a report (review, refinement, summary, research, ...) as one self-contained document, built on the `teach` skill. Use when the user asks for a report or runs /report.
+description: Report on code, a ticket or a topic as one self-contained document with diagrams. Use for a review, refinement, summary or research write-up.
 argument-hint: "<kind> <topic> [--out <path>] [--md] [--lang xx] [--audience me|team]"
 ---
 
@@ -11,8 +11,8 @@ Write a report: $ARGUMENTS
 ## Before you start
 
 1. Read `FORMAT-default.md` from this skill's folder, and `FORMAT-<kind>.md` if it exists.
-2. Resolve the target folder: `--out <path>` if given, otherwise the folder of an existing index in the current directory, otherwise ask. Never create folders on a guess.
-3. If `--lang` or `--audience` is missing, ask once, briefly. Do not assume.
+2. Find the target folder: `--out <path>`, else the folder of an existing index in the current directory, else ask.
+3. Missing `--lang` or `--audience`? Ask once, briefly.
 
 ## Write it with `teach`
 
@@ -20,18 +20,18 @@ Start a subagent with the Agent tool, `model: "sonnet"`, and give it everything 
 
 - the task, the kind, the topic, the target folder and the flags
 - the full text of `FORMAT-default.md`, and of `FORMAT-<kind>.md` if it exists
-- the instructions below
+- the rules below
 
-The subagent calls the Skill tool with `teach` and follows these rules on top of it:
+The subagent calls the Skill tool with `teach`. The deliverable is one report that answers one question for one reader. From `teach` it takes the workspace conventions, numbering, shared `./assets/`, sources first with citations, glossary, anchor links, and opening the file for the user. On top:
 
-- **This is a report, not a lesson.** Use `teach` for the workspace conventions, numbering, shared `./assets/`, sources first with citations, glossary, anchor links, and opening the file for the user. Ignore the mission interview, quizzes, learning records, zone of proximal development and communities.
-- **File:** `NNNN-<dash-case-slug>.html` (`.md` with `--md`) in the target folder. Take the next number from the folder, as `teach` does.
-- **Index:** update an index that already exists (`index.html` or `INDEX.md`). Never create one.
-- **Sources:** every claim about code carries `file:line` and a commit, every claim about others a link. State what was only read and not run. Never write from memory.
-- **Diagrams:** one call to the `diagram-re-design` skill per section that earns a picture, with the brief `<picture question> · <nodes and edges with sources> · <target file>`. Embed the returned `<svg>` in the report (and its font `<link>`). If a diagram fails, write a small table or the text instead and add the line `Diagram missing: <reason>`. Never stop for it.
+- **File:** `NNNN-<dash-case-slug>.html` (`.md` with `--md`) in the target folder. The next number comes from the folder, as in `teach`.
+- **Index:** update an index that exists (`index.html` or `INDEX.md`). Without one, write only the file.
+- **Diagrams:** one call to the `diagram-re-design` skill per diagram the format calls for, with the brief `<picture question> · <nodes and edges with sources> · <target file>`. Embed the returned `<svg>` in the report, and its font `<link>` once. A diagram fails? Write a small table or the text and add the line `Diagram missing: <reason>`. The report is written either way.
 
-When the subagent is done, tell the user the path of the report.
+Done when:
 
-## Planned, not built yet
+- the file exists in the target folder
+- every section has a headline, a text and a source marker
+- the index has an entry, if an index exists
 
-`FORMAT-summarize.md`, `FORMAT-research.md`. They do not exist yet, do not look for them. Those kinds use `FORMAT-default.md` until they do.
+Then tell the user the path of the report.
