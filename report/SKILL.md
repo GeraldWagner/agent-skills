@@ -12,7 +12,7 @@ Write a report: $ARGUMENTS
 
 1. Read `FORMAT-default.md` from this skill's folder, and `FORMAT-<kind>.md` if it exists.
 2. Find the target folder: `--out <path>`, else the folder of an existing index in the current directory, else ask.
-3. Read the context of the target folder, where it exists: `NOTES.md` (in the target folder and its parent), `MISSION.md`, `RESOURCES.md`, and the index. Follow them. They are read-only for this run.
+3. Read the context of the target folder, where it exists: `NOTES.md` (in the target folder and its parent), `MISSION.md`, `RESOURCES.md`, and the index. They are read-only for this run. Where `NOTES.md` prescribes path, numbering, index pattern or structure, it wins over this skill and the formats.
 4. Missing `--lang` or `--audience`? Ask once, briefly.
 
 ## Write it with `teach`
@@ -26,13 +26,13 @@ Start a subagent with the Agent tool, `model: "sonnet"`, and give it everything 
 
 The subagent calls the Skill tool with `teach`. The deliverable is one report that answers one question for one reader. From `teach` it takes the workspace conventions, numbering, shared `./assets/`, sources first with citations, glossary, anchor links, and opening the file for the user. On top:
 
-- **File:** `NNNN-<dash-case-slug>.html` (`.md` with `--md`) in the target folder. The next number comes from the folder, as in `teach`.
-- **Index:** read an index that exists (`index.html` or `INDEX.md`) before writing, update it after. Without one, write only the file.
+- **File:** path and number as the folder's conventions give them (`NOTES.md`, else the numbering of `teach`). No convention: `NNNN-<dash-case-slug>.html` in the target folder (`.md` with `--md`).
+- **Index:** read an index that exists (`index.html` or `INDEX.md`) before writing, update it after, pointing at the real path and following the index's own pattern. Without one, write only the file.
 - **Diagrams:** one call to the `diagram-re-design` skill per diagram the format calls for, with the brief `<picture question> · <nodes and edges with sources> · <target file>`. Embed the returned `<svg>` in the report, and its font `<link>` once. A diagram fails? Write a small table or the text and add the line `Diagram missing: <reason>`. The report is written either way.
 
 Done when:
 
-- the file exists in the target folder
+- the file exists at the path the folder's conventions give, or flat in the target folder when they give none
 - every section has a headline, a text and a source marker
 - the index has an entry, if an index exists
 
