@@ -17,7 +17,7 @@ Three to six. Each one:
 
 - **Headline:** the claim, not the topic ("The cache hides the failure", not "Caching").
 - **Diagram:** only if it beats a table. One picture question per section.
-- **Text:** two to four sentences. Mark each claim's source with exactly one of `[c]` code (`file:line`, commit), `[t]` ticket, `[d]` doc.
+- **Text:** two to four sentences. Mark each claim's source with exactly one of `[c]` code (`file:line`, commit), `[t]` ticket, `[d]` doc, `[r]` a run or test result.
 
 ## Open questions
 
