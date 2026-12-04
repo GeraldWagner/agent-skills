@@ -30,13 +30,14 @@ The subagent calls the Skill tool with `teach`. The deliverable is one report th
 
 - **File:** path and number as the folder's conventions give them (`NOTES.md`, else the numbering of `teach`). No convention: copy the structure of a sibling folder that has one (folder per ticket, index, context files); still unclear: ask once; no sibling: `NNNN-<dash-case-slug>.html` in the target folder (`.md` with `--md`).
 - **Index:** read an index that exists (`index.html` or `INDEX.md`) before writing, update it after, pointing at the real path and following the index's own pattern. Without one, write only the file.
-- **Helpers:** for each agent in `--with`, call the `subagents` skill with that agent, `model: "haiku"`, `effort: "low"` and the question the report needs answered. Use their findings as evidence with source markers. The verdict stays with you. the format calls for a header diagram and one per section. Start one call to the `diagram-re-design` skill per diagram, all together, each with the brief `<picture question> · <nodes and edges with sources> · <absolute target path>`. Embed the returned `<svg>` unchanged in the report, inside `<div class="dg">`, and its font `<link>` once. Add `.dg { border: 1.5px solid rgba(29,29,31,0.12); border-radius: 8px; }` once to the report's stylesheet. Colors or text need a change? Call the skill again with that in the brief. A diagram fails? Write a small table or the text and add the line `Diagram missing: <reason>`. The report is written either way.
+- **Helpers:** for each agent in `--with`, call the `subagents` skill with that agent, `model: "haiku"`, `effort: "low"` and the question the report needs answered. Use their findings as evidence with source markers. The verdict stays with you.
+- **Diagrams:** the format calls for a header diagram and, where it helps, more. Start one call to the `diagram-re-design` skill per diagram, all together, each with the brief `<picture question> · <nodes and edges with sources> · <absolute target path>`. Embed the returned `<svg>` unchanged in the report, inside `<div class="dg">`, and its font `<link>` once. Add `.dg { border: 1.5px solid rgba(29,29,31,0.12); border-radius: 8px; }` once to the report's stylesheet. Colors or text need a change? Call the skill again with that in the brief. A planned diagram fails? Write a small table or the text and add the line `Diagram missing: <reason>`. The report is written either way.
 
 Done when:
 
 - the file exists at the path the folder's conventions give, or where the sibling pattern puts it
 - every section has a headline, a text and a source marker
-- the header and every section have a diagram, or the line `Diagram missing: <reason>`
+- the header diagram exists, or the line `Diagram missing: <reason>`
 - the index has an entry, if an index exists
 - every agent in `--with` was called and its findings are used
 - the checks that `NOTES.md` names have run (a view check, a word limit)
