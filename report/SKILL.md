@@ -29,7 +29,7 @@ The subagent calls the Skill tool with `teach`. The deliverable is one report th
 
 - **File:** path and number as the folder's conventions give them (`NOTES.md`, else the numbering of `teach`). No convention: copy the structure of a sibling folder that has one (folder per ticket, index, context files); still unclear: ask once; no sibling: `NNNN-<dash-case-slug>.html` in the target folder (`.md` with `--md`).
 - **Index:** read an index that exists (`index.html` or `INDEX.md`) before writing, update it after, pointing at the real path and following the index's own pattern. Without one, write only the file.
-- **Diagrams:** one call to the `diagram-re-design` skill per diagram the format calls for, with the brief `<picture question> · <nodes and edges with sources> · <target file>`. Embed the returned `<svg>` in the report, and its font `<link>` once. A diagram fails? Write a small table or the text and add the line `Diagram missing: <reason>`. The report is written either way.
+- **Diagrams:** one call to the `diagram-re-design` skill per diagram the format calls for, with the brief `<picture question> · <nodes and edges with sources> · <absolute target path>`. Embed the returned `<svg>` unchanged in the report, and its font `<link>` once. Colors or text need a change? Call the skill again with that in the brief. A diagram fails? Write a small table or the text and add the line `Diagram missing: <reason>`. The report is written either way.
 
 Done when:
 
