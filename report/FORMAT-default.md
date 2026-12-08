@@ -20,7 +20,7 @@ Branch, commit, date. Say if you read it or ran it. Without state, `file:line` s
 Three to six. Each one:
 
 - **Headline:** the claim, not the topic ("The cache hides the failure", not "Caching").
-- **Diagram:** one per section, one picture question each. Draw it even when a table could do the job. Use a table or text only when there is nothing to connect or compare: then add the line `Diagram missing: <reason>`.
+- **Diagram:** only where something connects or flows, one picture question each, at most 3 sections with a diagram (header diagram on top, 4 in total). Elsewhere use a table or text and add the line `Diagram missing: <reason>`.
 - **Text:** two to four sentences. Mark each claim's source with exactly one of `[c]` code (`file:line`, commit), `[t]` ticket, `[d]` doc, `[r]` a run or test result.
 
 ## Open questions

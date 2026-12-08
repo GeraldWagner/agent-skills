@@ -131,7 +131,7 @@ Legende als waagerechter Streifen unten mit ~60px Extra-Höhe in der viewBox, nu
    - `python3 scripts/self_check.py <datei>`
    - `python3 scripts/verify_geometry.py <datei>`
    Jeden Befund beheben, erneut prüfen.
-5. **Rendern und ansehen.** `python3 scripts/export_png.py <datei> <tmp>/preview.png 1` in einen Temp-Ordner, PNG mit Read öffnen. Suche: abgeschnittener oder überlappender Text, Label weit weg vom eigenen Pfeil, Pfeil durch fremde Box oder ins Leere, gestapelte Pfeile, ungleiche Abstände, dichter Block neben leerer Fläche, Inhalt am viewBox-Rand, zu kleiner Text. **Nenne mindestens einen Mangel oder begründe je Punkt, warum er nicht zutrifft.** Erst umbauen (Richtung, Gruppen, kürzere Labels), dann Koordinaten schieben. Höchstens 2 Runden. Bei Zweifeln über Geometrie gilt `verify_geometry.py` vor dem Auge. Fehlt Playwright oder der Browser: Schritt überspringen und „nicht visuell geprüft“ melden.
+5. **Rendern und ansehen.** Steht im Auftrag `schnell`: Schritt überspringen, „nicht visuell geprüft (schnell)“ melden. Sonst: `python3 scripts/export_png.py <datei> <tmp>/preview.png 1` in einen Temp-Ordner, PNG mit Read öffnen. Suche: abgeschnittener oder überlappender Text, Label weit weg vom eigenen Pfeil, Pfeil durch fremde Box oder ins Leere, gestapelte Pfeile, ungleiche Abstände, dichter Block neben leerer Fläche, Inhalt am viewBox-Rand, zu kleiner Text. **Nenne mindestens einen Mangel oder begründe je Punkt, warum er nicht zutrifft.** Erst umbauen (Richtung, Gruppen, kürzere Labels), dann Koordinaten schieben. Höchstens 2 Runden. Bei Zweifeln über Geometrie gilt `verify_geometry.py` vor dem Auge. Fehlt Playwright oder der Browser: Schritt überspringen und „nicht visuell geprüft“ melden.
 6. **Taste Gate** (§9).
 
 ---
