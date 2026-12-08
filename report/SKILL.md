@@ -25,7 +25,7 @@ Start a subagent with the Agent tool, `model: "sonnet"`, and give it everything 
 - what the context files of the target folder say
 - the rules below
 
-The subagent calls the Skill tool with `teach`. The deliverable is one report that answers one question for one reader. From `teach` it takes numbering, shared `./assets/`, sources first with citations, anchor links, and opening the file for the user. On top:
+The subagent calls the Skill tool with `teach`, then with `i-have-adhd`. The `i-have-adhd` rules shape the report text: answer first, short sections, concrete next action at the end, no preamble. The format's structure wins where they clash. The deliverable is one report that answers one question for one reader. From `teach` it takes numbering, shared `./assets/`, sources first with citations, anchor links, and opening the file for the user. On top:
 
 - **File:** path and number as the folder's conventions give them (`NOTES.md`, else the numbering of `teach`). No convention: copy the structure of a sibling folder that has one (folder per ticket, index, context files); still unclear: ask once; no sibling: `NNNN-<dash-case-slug>.html` in the target folder (`.md` with `--md`).
 - **Index:** read an index that exists (`index.html` or `INDEX.md`) before writing, update it after, pointing at the real path and following the index's own pattern. Without one, write only the file.
