@@ -18,7 +18,12 @@ Write a report: $ARGUMENTS
 
 ## Write it with `teach`
 
-Start a subagent with the Agent tool, `model: "sonnet"`, and give it everything it needs in the prompt (it does not see this conversation):
+Use those skills to unslop
+
+- skyll > frontend-design-deslop > "avoid generic AI frontend design aesthetics"
+- skyll > no-ai-slop > "remove generic AI writing patterns from text"
+
+Also ...
 
 - the task, the kind, the topic, the target folder, the settled path and language
 - the full text of `FORMAT-default.md`, and of `FORMAT-<kind>.md` if it exists
